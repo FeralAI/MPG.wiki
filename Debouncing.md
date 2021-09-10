@@ -1,4 +1,4 @@
-If the `MPG.debounceMS` value is greater than 0, you will need to implement a function call `getMills()` which returns a `uint32_t` value. Some common examples are:
+If the `MPG.debounceMS` value is greater than 0, you will need to implement a function named `getMillis()` which returns a `uint32_t` value. Some common examples are:
 
 ```c++
 // Arduino
