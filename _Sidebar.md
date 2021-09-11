@@ -1,1 +1,1 @@
-<<GlobalTOC()>>
+<<GlobalTOC("Contents")>>
