@@ -1,1 +1,1 @@
-<<GlobalTOC("Contents")>>
+<<Navigation("Contents")>>
